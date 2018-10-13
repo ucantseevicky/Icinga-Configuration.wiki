@@ -1,0 +1,9 @@
+Welcome to the Icinga-Configuration wiki!
+
+
+Install Icinga on Centos7 - Server monitoring tool
+# # ## 
+DOCUMENTS FOLLOWED:
+
+icinga2 documentation { https://www.icinga.com/docs/icinga2/latest/doc/02-getting-started/}
+Vultr Docs 　{ https://www.vultr.com/docs/how-to-install-icinga-2-and-icinga-web-2-on-centos-7}
